@@ -30,8 +30,8 @@ I’m passionate about building projects that blend design, animation, and techn
 ---
 
 ## 📚 Academic background
-Currently enrolled in the **IT Academy Bootcamp (Barcelona Activa)**, focusing on web development (React, TypeScript, Tailwind, Vite).
-Also in **42 Barcelona** focusing on software developing and computer science.
+- Currently enrolled in the **IT Academy Bootcamp (Barcelona Activa)**, focusing on web development (React, TypeScript, Tailwind, Vite).
+- Also in **42Barcelona** focusing on software developing and computer science.
 
 ---
 
